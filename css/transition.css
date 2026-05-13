@@ -1,0 +1,122 @@
+.cont {
+  background-color: plum;
+  height: 200px;
+  width: 200px;
+  cursor: pointer;
+  margin: 5px;
+  transition:
+    width 5s,
+    background-color 3s;
+}
+
+.cont:hover {
+  width: 500px;
+  background-color: lightpink;
+}
+
+.btn {
+  background-color: lightcoral;
+  border-radius: 5px;
+  padding: 3px 8px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    color 2s,
+    background-color 1s;
+}
+
+.btn:hover {
+  background-color: black;
+  color: white;
+}
+
+.img-cont {
+  background-color: plum;
+  width: 500px;
+  height: 500px;
+  padding: 20px;
+  /* transition: all 5s; */
+}
+
+.img-cont .image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.img-cont .image2 {
+  display: none;
+}
+
+.img-cont:hover .image2 {
+  display: block;
+  transition: display 3s;
+}
+
+.img-cont:hover .image1 {
+  display: none;
+}
+
+.trans-con {
+  margin-top: 300px;
+  border: 2px solid black;
+  width: 800px;
+}
+
+.trans-con .transform {
+  width: 200px;
+  height: 200px;
+  background-color: purple;
+  margin: 75px;
+  position: relative;
+  animation-name: myAnimation;
+  animation-duration: 9s;
+  animation-delay: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.trans-con .transform:hover {
+  transition: all 3s ease-in-out;
+  /* transform: rotate(360deg); */
+  /* transform: scale(-1); */
+  /* transform: skew(360deg); */
+  /* transform: translate(-30px, -50px); */
+  /* transform: rotateX(360deg); */
+  /* transform: rotateY(360deg); */
+  transform: rotate(360deg) scale(1.4) skewX(80deg) rotateX(60deg);
+}
+
+@keyframes myAnimation {
+  /* from {
+    background-color: plum;
+    width: 500px;
+  }
+  to {
+    background-color: aqua;
+    width: 800px;
+  } */
+
+  0% {
+    background-color: red;
+    top: 0px;
+    left: 0px;
+  }
+
+  25% {
+    background-color: yellow;
+    top: 25px;
+    left: 25px;
+  }
+  50% {
+    background-color: blue;
+    top: 40px;
+    left: 40px;
+  }
+  100% {
+    background-color: green;
+    top: 60px;
+    left: 60px;
+  }
+}

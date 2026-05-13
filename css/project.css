@@ -1,0 +1,160 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Playfair Display;
+}
+
+.gen-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  height: 100vh;
+  background-image:
+    linear-gradient(
+      to right bottom,
+      rgba(12, 12, 12, 0.2),
+      rgba(11, 11, 11, 0.9)
+    ),
+    url("../images/hero-bg.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.gen-cont header {
+  /* background-color: black; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 35px;
+}
+
+header .img-cont {
+  width: 100px;
+  height: 100px;
+}
+
+.img-cont img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+header .nav {
+  display: flex;
+  align-items: start;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  opacity: 0.7;
+}
+
+.nav a:active {
+  opacity: 1;
+}
+
+.nav a:hover {
+  opacity: 1;
+}
+
+header .cta {
+  display: flex;
+  align-items: center;
+}
+
+.cta .fa-cart-arrow-down {
+  color: white;
+}
+
+.cta .fa-bars {
+  display: none;
+}
+
+.gen-cont .text-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  width: 70%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.text-cont h1 {
+  font-size: 60px;
+}
+
+.text-cont p {
+  font-size: 16px;
+}
+
+.text-cont .action-btn-con {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.action-btn-con .action-btn {
+  border-radius: 10px;
+  padding: 10px 30px;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.action-btn-con .fill {
+  background-color: #820065;
+  color: white;
+}
+
+.action-btn-con .outline {
+  border: 2px solid white;
+  background-color: transparent;
+  color: white;
+  transition: background-color 0.5s ease-in-out;
+}
+
+.action-btn-con .outline:hover {
+  background-color: white;
+  color: black;
+}
+
+@media screen and (max-width: 400px) {
+  .gen-cont header {
+    padding: 0px 19px;
+  }
+  header .nav {
+    display: none;
+  }
+  header .cta {
+    gap: 10px;
+  }
+  header .img-cont {
+    height: 75px;
+  }
+  .cta .fa-bars {
+    display: block;
+    color: white;
+    font-size: 30px;
+  }
+  .cta .fa-cart-arrow-down {
+    font-size: 25px;
+  }
+  .gen-cont .text-cont {
+    width: 100%;
+    padding: 0 8px;
+  }
+  .text-cont h1 {
+    font-size: 30px;
+    font-weight: 600;
+  }
+}
