@@ -1,0 +1,144 @@
+* {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: antiquewhite;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.headerCon {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 25px;
+  width: 100%;
+}
+
+.headerCon .navCon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navCon h4 {
+  color: #506683;
+  font-weight: 600;
+  font-size: 12.9px;
+  cursor: pointer;
+}
+
+.navCon .navitem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navitem .nav1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav1 .numCon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.numCon a {
+  color: #1da1f2;
+  font-weight: 600;
+  font-size: 12.9px;
+  text-decoration: none;
+}
+
+.country {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #506683;
+  border-radius: 30px;
+  padding: 8px;
+  font-weight: 600;
+  font-size: 12.9px;
+  color: #506683;
+}
+
+.productSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  background-color: white;
+  padding: 10px;
+}
+
+.productSection .productCard {
+  width: 100%;
+  border: 1px solid #e5f1ff;
+  box-shadow: 20px black;
+  border-radius: 6px;
+}
+
+.productCard img {
+  width: 100%;
+  border-top-right-radius: 8px;
+  border-top-left-radius: 8px;
+}
+
+.productCard .productDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+}
+
+.productDetails h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #384a62;
+}
+
+.productDetails p {
+  font-size: 12.8px;
+  color: #708095;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.productDetails h5 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #384a62;
+}
+
+.productDetails button {
+  background-color: #d77f81;
+  border-radius: 5px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  padding: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+}
